@@ -1,3 +1,8 @@
+---
+title: "Software Singularity"
+date: 2026-12-22
+---
+
 Boris Cherny’s December 21, 2026 post on the "software singularity" is written for engineering leaders, but it has direct implications for GRC. His core argument is that software is now faster to build than to plan, with AI writing nearly all of the code at Anthropic and increasingly automating deployments too. If that pace of delivery becomes the norm, manual compliance processes are going to become the main bottleneck—and teams will start looking for ways around them.
 
 Cherny points out that as coding friction drops, the biggest slowdowns left are cross-team coordination, non-engineering functions, and internal company processes. In practice, that is GRC. Legacy models built around weekly Change Advisory Boards, manual evidence pulls, and point-in-time sampling were never designed for teams shipping at 10x speed. Having a written policy that requires thorough change review does not mean much if the actual implementation breaks down under volume.
