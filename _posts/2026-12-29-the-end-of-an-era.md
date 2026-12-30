@@ -9,4 +9,6 @@ While reading, I got to thinking, is it really the end? Me living in a complianc
 
 At work, I use a fair amount of AI tools—we're an OpenAI shop, so ChatGPT and Codex, but I also use a fair amount of GitHub Copilot. I think the real trick here is KNOWING what to ask for out of your AI tool. Two different people can ask for the same result, but get two different things because of different wording. Of course, you also have to validate the product of the tooling to ensure it is correct. That's something that well may be taken over by AI one of these days, but not now.
 
-I've read that the number of people going into computer science degrees is going down. I see on Reddit someone posting their project and people in the comments just replying with "AI slop." Lol, even my 13 yr old son is against AI slop. Maybe there will still be a place for artists who write code, but then again maybe not. I'm just going to enjoy being in the grey area of compliance and engineering tinkering with my own tools. Including the AI skill I just built to publish this post.
+I've read that the number of people going into computer science degrees is going down. I see on Reddit someone posting their project and people in the comments just replying with "AI slop." Lol, even my 13 yr old son is against AI slop. Maybe there will still be a place for artists who write code, but then again maybe not. I'm just going to enjoy being in the grey area of compliance and engineering tinkering with my own tools.
+
+(And yes, I'm literally using an AI tool to publish this blog post.)
